@@ -4,7 +4,7 @@
   "id": "openrouter",
   "name": "OpenRouter",
   "display_name": "OpenRouter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenRouter provides one API for hundreds of models from dozens of providers (OpenAI, Anthropic, Google, Meta, DeepSeek, Qwen, and more). Includes zero-cost ':free' variants with rate limits, and a unified image generation API.",
   "api_contract": "peldrun.llm.provider.v1",
   "transport": "native",
